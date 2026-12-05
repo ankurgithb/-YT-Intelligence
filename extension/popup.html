@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>YT Video Summarizer</title>
+  <link rel="stylesheet" href="popup.css" />
+</head>
+<body>
+  <h1>YT Video Summarizer</h1>
+
+  <div id="notyt" class="hidden">Open a YouTube video tab first.</div>
+
+  <div id="main">
+    <button id="sumBtn">Summarize this video</button>
+
+    <div class="askrow">
+      <input id="q" type="text" maxlength="500" placeholder="Ask a question about the video…" />
+      <button id="askBtn">Ask</button>
+    </div>
+
+    <pre id="out" aria-live="polite"></pre>
+  </div>
+
+  <details>
+    <summary>Settings</summary>
+    <label>API token (from backend/.env)</label>
+    <input id="token" type="password" autocomplete="off" />
+    <button id="saveBtn">Save</button>
+  </details>
+
+  <script src="popup.js"></script>
+</body>
+</html>
