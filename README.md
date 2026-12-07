@@ -2,22 +2,18 @@
 
 ```
 yt-summarizer/
-├── backend/      <- your RAG code wrapped in a small local API
+├── backend/      
 │   ├── rag.py
 │   ├── server.py
 │   ├── requirements.txt
 │   └── .env.example
-└── extension/    <- the Chrome extension (load this folder in Chrome)
+└── extension/   
     ├── manifest.json
     ├── popup.html
     ├── popup.css
     └── popup.js
 ```
 
-Why a backend? Your RAG code is Python (LangChain + FAISS), and a Chrome extension
-runs JavaScript. The extension sends the video URL to a server running on YOUR
-computer, which runs the RAG and returns the summary. Your Gemini key stays on
-your machine and is never put inside the extension.
 
 ## Step 1 – Start the backend
 
